@@ -1,0 +1,335 @@
+*
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LABTV | Streaming di Film e Serie TV</title>
+    <link rel="icon" type="image/png" href="LabTV-Loghi (1)/1.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pagehome.css">
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="LabTV-Loghi (1)/1.png" alt="LABTV Logo">
+            <span>LABTV</span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Catalogo</a></li>
+                <li><a href="#">Contatti</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <button class="btn-login">Login/Registrazione</button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Benvenuto su LABTV</h1>
+            <p>Il miglior streaming di film e serie TV in alta definizione</p>
+            <button class="btn-watch">GUARDA ORA</button>
+        </div>
+    </section>
+
+    <!-- Film in evidenza -->
+    <section class="movie-section">
+        <h2><i class="fas fa-fire"></i> Film in evidenza</h2>
+        <div class="movie-row">
+            <!-- Film 1 -->
+            <div class="movie-card" data-movie-id="1">
+                <img src="https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+                    alt="Interstellar">
+                <div class="movie-info">
+                    <h3>Interstellar</h3>
+                    <p>Un gruppo di astronauti viaggia attraverso un wormhole in cerca di una nuova casa per l'umanità.
+                    </p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 2 -->
+            <div class="movie-card" data-movie-id="2">
+                <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg"
+                    alt="Inception">
+                <div class="movie-info">
+                    <h3>Inception</h3>
+                    <p>Un ladro che ruba segreti attraverso la condivisione dei sogni viene incaricato di piantare
+                        un'idea nella mente di un CEO.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 3 -->
+            <div class="movie-card" data-movie-id="3">
+                <img src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg"
+                    alt="The Dark Knight">
+                <div class="movie-info">
+                    <h3>The Dark Knight</h3>
+                    <p>Batman affronta il criminale Joker in una battaglia per l'anima di Gotham City.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+
+            <!-- Film 4 -->
+            <div class="movie-card" data-movie-id="4">
+                <img src="https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+                    alt="Pulp Fiction">
+                <div class="movie-info">
+                    <h3>Pulp Fiction</h3>
+                    <p>Le vite di due sicari, un pugile, una moglie di gangster e una coppia di rapinatori si
+                        intrecciano in quattro storie di violenza e redenzione.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 5 -->
+            <div class="movie-card" data-movie-id="5">
+                <img src="https://m.media-amazon.com/images/M/MV5BMmEzNTkxYjQtZTc0MC00YTVjLTg5ZTEtZWMwOWVlYzY0NWIwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+                    alt="Fight Club">
+                <div class="movie-info">
+                    <h3>Fight Club</h3>
+                    <p>Un uomo insoddisfatto forma un club segreto di combattimento come terapia radicale, ma la
+                        situazione sfugge al controllo.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serie TV -->
+    <section class="movie-section">
+        <h2><i class="fas fa-tv"></i> Serie TV popolari</h2>
+        <div class="movie-row">
+            <!-- Serie 1 -->
+            <div class="movie-card" data-movie-id="6" data-type="series">
+                <img src="https://m.media-amazon.com/images/M/MV5BMDZkYmVhNjMtNWU4MC00MDQxLWE3MjYtZGMzZWI1ZjhlOWJmXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg"
+                    alt="Stranger Things">
+                <div class="movie-info">
+                    <h3>Stranger Things</h3>
+                    <p>Quando un ragazzo scompare, una piccola città scopre un mistero che coinvolge esperimenti
+                        segreti, forze soprannaturali e una strana bambina.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Serie 2 -->
+            <div class="movie-card" data-movie-id="7" data-type="series">
+                <img src="https://m.media-amazon.com/images/M/MV5BYmQ4YWMxYjUtNjZmYi00MDQ1LWFjMjMtNjA5ZDdiYjdiODU5XkEyXkFqcGdeQXVyMTMzNDExODE5._V1_.jpg"
+                    alt="Breaking Bad">
+                <div class="movie-info">
+                    <h3>Breaking Bad</h3>
+                    <p>Un insegnante di chimica malato di cancro si rivolge alla produzione e vendita di metanfetamine
+                        per garantire il futuro della sua famiglia.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Serie 3 -->
+            <div class="movie-card" data-movie-id="8" data-type="series">
+                <img src="https://th.bing.com/th/id/OIP.nE-jLr7K2tmUcg2gs4SbMQAAAA?w=209&h=180&c=7&r=0&o=5&pid=1.7"
+                    alt="The Mandalorian">
+                <div class="movie-info">
+                    <h3>The Mandalorian</h3>
+                    <p>Un cacciatore di taglie solitario lavora ai margini della galassia, lontano dall'autorità della
+                        Nuova Repubblica.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Serie 4 -->
+            <div class="movie-card" data-movie-id="9" data-type="series">
+                <img src="https://m.media-amazon.com/images/M/MV5BYTRiNDQwYzAtMzVlZS00NTI5LWJjYjUtMzkwNTUzMWMxZTllXkEyXkFqcGdeQXVyNDIzMzcwNjc@._V1_.jpg"
+                    alt="Game of Thrones">
+                <div class="movie-info">
+                    <h3>Game of Thrones</h3>
+                    <p>Nove famiglie nobili combattono per il controllo delle terre di Westeros, mentre un antico nemico
+                        ritorna dopo essere stato dormiente per millenni.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Serie 5 -->
+            <div class="movie-card" data-movie-id="10" data-type="series">
+                <img src="https://th.bing.com/th/id/OIP.5GXMWzjvja13qo-QnUkzHwHaK-?w=128&h=187&c=7&r=0&o=5&pid=1.7"
+                    alt="The Witcher">
+                <div class="movie-info">
+                    <h3>The Witcher</h3>
+                    <p>Geralt di Rivia, un cacciatore di mostri mutante, lotta per trovare il suo posto in un mondo in
+                        cui le persone spesso si dimostrano più malvagie delle bestie.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuove uscite -->
+    <section class="movie-section">
+        <h2><i class="fas fa-star"></i> Nuove uscite</h2>
+        <div class="movie-row">
+            <!-- Film 6 -->
+            <div class="movie-card" data-movie-id="11">
+                <img src="https://m.media-amazon.com/images/M/MV5BN2FjNmEyNWMtYzM0ZS00NjIyLTg5YzYtYThlMGVjNzE1OGViXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg"
+                    alt="Dune">
+                <div class="movie-info">
+                    <h3>Dune</h3>
+                    <p>Il figlio di una nobile famiglia viene coinvolto nella guerra per il controllo del deserto
+                        pianeta Arrakis, unica fonte della sostanza più preziosa dell'universo.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 7 -->
+            <div class="movie-card" data-movie-id="12">
+                <img src="https://m.media-amazon.com/images/M/MV5BYWQ2NzQ1NjktMzNkNS00MGY1LTgwMmMtYTllYTI5YzNmMmE0XkEyXkFqcGdeQXVyMjM4NTM5NDY@._V1_.jpg"
+                    alt="No Time to Die">
+                <div class="movie-info">
+                    <h3>No Time to Die</h3>
+                    <p>James Bond ha lasciato il servizio attivo e sta godendosi una vita tranquilla in Giamaica. Ma la
+                        sua pace è di breve durata quando il suo vecchio amico Felix Leiter della CIA si presenta
+                        chiedendo aiuto.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 8 -->
+            <div class="movie-card" data-movie-id="13">
+                <img src="https://m.media-amazon.com/images/M/MV5BMDdmMTBiNTYtMDIzNi00NGVlLWIzMDYtZTk3MTQ3NGQxZGEwXkEyXkFqcGdeQXVyMzMwOTU5MDk@._V1_.jpg"
+                    alt="The Batman">
+                <div class="movie-info">
+                    <h3>The Batman</h3>
+                    <p>Quando un killer prende di mira l'élite di Gotham con una serie di macabri intrighi, Batman deve
+                        indagare sulla corruzione nascosta della città e mettere in discussione il coinvolgimento della
+                        sua famiglia.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 9 -->
+            <div class="movie-card" data-movie-id="14">
+                <img src="https://m.media-amazon.com/images/M/MV5BZWMyYzFjYTYtNTRjYi00OGExLWE2YzgtOGRmYjAxZTU3NzBiXkEyXkFqcGdeQXVyMzQ0MzA0NTM@._V1_.jpg"
+                    alt="Spider-Man: No Way Home">
+                <div class="movie-info">
+                    <h3>Spider-Man: No Way Home</h3>
+                    <p>Con l'identità di Spider-Man ora rivelata, Peter chiede aiuto al Dottor Strange. Quando un
+                        incantesimo va storto, nemici pericolosi da altri mondi iniziano a comparire.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+
+            <!-- Film 10 -->
+            <div class="movie-card" data-movie-id="15">
+                <img src="data:image/jpeg;base64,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"
+                    alt="Top Gun: Maverick">
+                <div class="movie-info">
+                    <h3>Top Gun: Maverick</h3>
+                    <p>Dopo più di trent'anni di servizio come uno dei migliori aviatori della Marina, Pete "Maverick"
+                        Mitchell è dove appartiene, spingendo i limiti come coraggioso pilota collaudatore.</p>
+                    <button class="btn-play"><i class="fas fa-play"></i> Guarda</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal per dettagli film/serie -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-poster">
+                    <img id="modalPoster" src="" alt="Poster">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalSynopsis"></p>
+                    <button class="btn-watch"><i class="fas fa-play"></i> GUARDA ORA</button>
+
+                    <!-- Sezione episodi (solo per serie TV) -->
+                    <div class="episodes-container" id="episodesContainer">
+                        <h3>Episodi</h3>
+                        <div class="episodes-list" id="episodesList">
+                            <!-- Gli episodi verranno inseriti qui via JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Play -->
+    <div class="play-popup" id="playPopup" style="display: none;">
+        <div class="play-popup-content">
+            <span class="close-play-popup" id="closePlayPopup" aria-label="Chiudi">&times;</span>
+            <div class="play-popup-body">
+                <div class="play-popup-icon"><i class="fas fa-play"></i></div>
+                <h2 id="playPopupTitle">Riproduci</h2>
+                <p class="play-popup-text">Anteprima trailer (muto). Clicca Avvia per il player completo.</p>
+                <div class="video-container">
+                    <iframe id="playIframe" src="" title="Trailer" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <div class="play-popup-actions">
+                    <button class="btn-watch" id="confirmPlay"><i class="fas fa-play"></i> Avvia</button>
+                    <button class="btn-cancel" id="cancelPlay">Annulla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LABTV</h3>
+                <p>Il miglior servizio di streaming per film e serie TV in alta definizione.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Link veloci</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Catalogo</a></li>
+                    <li><a href="#">Contatti</a></li>
+                    <li><a href="#">Login/Registrazione</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Social</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 LABTV. Tutti i diritti riservati.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Termini di servizio</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

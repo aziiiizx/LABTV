@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab TV - Accesso</title>
+    <link rel="icon" type="image/png" href="LabTV-Loghi (1)/1.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo -->
+    <header class="logo-header">
+        <h1><span class="lab-text">LAB</span><span class="tv-text">TV</span> <i
+                class="fas fa-play-circle pulse-icon"></i></h1>
+    </header>
+
+    <!-- Area Principale -->
+    <main class="container">
+        <section>
+            <!-- Form di Accesso -->
+            <div id="login-form">
+                <h3><i class="fas fa-sign-in-alt"></i> Accedi</h3>
+                <form id="login">
+                    <div class="input-group">
+                        <input type="email" id="login-email" autocomplete="username" required placeholder=" ">
+                        <label for="login-email">Email</label>
+                        <div class="error-message" id="login-email-error">Inserisci un indirizzo email valido</div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="login-password" autocomplete="current-password" required
+                            placeholder=" " minlength="6">
+                        <label for="login-password">Password</label>
+                        <div class="error-message" id="login-password-error">La password deve contenere almeno 6
+                            caratteri</div>
+                    </div>
+                    <button type="submit">
+                        <span>Accedi</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <div class="auth-link">
+                        <a href="#" id="forgot-password">Password dimenticata?</a>
+                    </div>
+
+                    <div class="auth-link">
+                        Non hai un account? <a href="#" id="show-register">Registrati</a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Form di Registrazione -->
+            <div id="register-form" style="display: none;">
+                <h3><i class="fas fa-user-plus"></i> Registrati</h3>
+                <form id="register">
+                    <div class="input-group">
+                        <input type="email" id="register-email" autocomplete="email" required placeholder=" ">
+                        <label for="register-email">Email</label>
+                        <div class="error-message" id="register-email-error">Inserisci un indirizzo email valido</div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="register-password" autocomplete="new-password" required
+                            placeholder=" " minlength="6">
+                        <label for="register-password">Password</label>
+                        <div class="error-message" id="register-password-error">La password deve contenere almeno 6
+                            caratteri</div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="register-confirm" autocomplete="new-password" required
+                            placeholder=" ">
+                        <label for="register-confirm">Conferma Password</label>
+                        <div class="error-message" id="register-confirm-error">Le password non coincidono</div>
+                    </div>
+
+                    <div class="privacy-check">
+                        <input type="checkbox" id="privacy-agreement" required>
+                        <label for="privacy-agreement">Accetto l'<a href="#">informativa sulla privacy</a> e i <a
+                                href="#">termini di servizio</a></label>
+                        <div class="error-message" id="privacy-error">Devi accettare l'informativa sulla privacy</div>
+                    </div>
+
+                    <button type="submit">
+                        <span>Crea Account</span>
+                        <i class="fas fa-user-plus"></i>
+                    </button>
+
+                    <div class="auth-link">
+                        Hai già un account? <a href="#" id="show-login">Accedi</a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Feedback messaggio -->
+            <div id="form-feedback" class="form-feedback"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; <span id="current-year"></span> Lab TV. Tutti i diritti riservati.</p>
+        <div class="footer-links">
+            <a href="#">Termini di Servizio</a>
+            <a href="#">Privacy</a>
+            <a href="#">Contatti</a>
+        </div>
+    </footer>
